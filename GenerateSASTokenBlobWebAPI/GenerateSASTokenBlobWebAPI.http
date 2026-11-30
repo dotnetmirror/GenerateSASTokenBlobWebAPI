@@ -1,0 +1,6 @@
+@GenerateSASTokenBlobWebAPI_HostAddress = http://localhost:5267
+
+GET {{GenerateSASTokenBlobWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
